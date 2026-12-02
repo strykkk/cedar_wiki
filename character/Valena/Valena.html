@@ -1,162 +1,192 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<title>KEDR wiki</title>
-		<link rel="stylesheet" type="text/css" href="..\..\wiki.css"/>
-		<script type="text/javascript" src="../Character.js" defer></script>
-		<meta http-equiv="X-UA-compatible" content="IE=edge" >
-        <link rel="icon" href="..\..\Codename_Cedar_Cover_Image.webp">
-	</head>
-		<body style="background-color:rgb(29, 29, 29);">
-        <table class="menu" style="font-size: 150%;">
-        <tr class="menu_tr_1">
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="padding-left: 0.2vw;">Related topics :</a></td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;" href="../../character_list.html">[Characters]</a></td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;"href="../../Faction/JointDT/JointDT.html">[JDR]</a><td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;" href=""></a><td></td>
-        </tr>
-        </table>
-        
-        <table class="menu">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style="width:50%; border: 0px; padding: 0px; text-align: left;">
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+    </head>
+    <body>
 
-                    <table class="menu" style="border: 0px; ">
-                        <tr class="menu_tr_1" style="font-size: 250%;">
-                            <td class="td_stat_info" style="width: 25%;"><a class="Name">Valena</a></td>
-                            <td class="td_stat_info" style="width: 25%;"><a class="Name"></a></td>
-                        </tr>
-                    </table>
-                    
-                    <table class="menu" style="border: 3px solid rgb(82, 82, 82); background-color: rgb(41, 41, 41);">
-                        <tr class="menu_tr_1" style="font-weight:bold;">
-                            <td class="td_stat_info">[ BASIC FILE ]</td>
-                        </tr>
-                                                <tr class="menu_tr_1">
-                            <td class="td_stat_info">Titlle</td>
-                            <td class="td_stat_info">Guide</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Race</td>
-                            <td class="td_stat_info">Earthling</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Occupation</td>
-                            <td class="td_stat_info">Military Personal</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">EGO Strength</td>
-                            <td class="td_stat_info">None</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Nationality</td>
-                            <td class="td_stat_info">Primorsky republic</td>
-                        </tr>
-                       <tr class="menu_tr_1">
-                            <td class="td_stat_info">Class</td>
-                            <td class="td_stat_info">NPC</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Affiliation</td>
-                            <td class="td_stat_info">Eastern Project preparatory group</td>
-                        </tr>
-                    </table>
+        <img src="../../main screen ui/border.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
 
-                </td>
-                <td class="menu_td menu_td_1 IMG_text" style="width:50%; border: 0px; background-image: url(IMG.png);">
-                    <table class="menu" style="border: 0px;">
-                        <tr>
+        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 13%; left: 47%; width: 33vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 4;">
 
-                        </tr>
-                    </table>
-</div>
-                </td>
-            </tr>
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../index.html">[ MAIN MENU ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;"></a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;"></a>
+            </div>
 
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
 
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
 
-        </table>
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 20px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="font-weight: bold; margin-bottom: 20px;">
+                    [ CHARACTER INFO ]
+                </div>
+            </div>
+        </div>
 
         <br>
-<div class="menu_element" >
-        <table class="menu" style="margin: 0px;">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style=" border: 0px; text-align: left; padding: 5px; margin: 0px; justify-content: center; display:grid" ><div class="text" style="text-align: left; font-size: 100%; padding: 5px; max-width:900px ; padding-left: 2%; justify-content: center;">
-                    <a class="Lore_txt" style="font-size: 130%;"><b>Personal History & Personal Report</b></a><br> <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
 
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Valena Edmoundovna was one of the earliest members of the Eastern Project preparatory group sent to Nox Planet. On one hand, resources and manpower were extremely scarce; on the other, she was unfamiliar with the Unified Territory. These factors made her work exceptionally challenging. However, she remained undaunted, for her, the search for the "Legacy" held extraordinary significance.
-                    </a><br> <br>
-                                        <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Valena was born in 1976 in Petrograd (now called Ingemarlandia). Her father was a nuclear submarine officer, her mother a secondary school teacher, and her grandfather had fought in the Great Patriotic War(WW2). She excelled academically from a young age, graduating from the experimental high school affiliated with Proletarsk University and then enrolling in the Дальневосточное высшее общевойсковое командное училище (Far Eastern Higher Combined Arms Command School) named after Marshal K. K. Rokossovsky.
-
-
-
-                    </a><br> <br>
-                                        <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;In 1995, Valena graduated, received her commission, and was assigned to the 120th Guards Naval Infantry Brigade, not far from her hometown. However, the Union soon fell into disarray and civil war. After crossing nearly the entire nation with her comrades, she managed to find refuge in the Primoriye using the connections she had built during her time at the military academy. Fortunately, this area was spared from the flames of war but had become part of the newly formed "Primorsky Republic."
-
-
-                    </a><br> <br>
-                                        <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Despite surviving such turmoil, Valena did not settle in the Primoriye for long. The semi-autonomous megacorporation Nefteyugansk Trust, wealthy beyond measure, launched the "Eastern Project" to search for the "Legacy" on Nox Planet and sought assistance from the Primorsky Republic. Nox Planet, as it happened, was a place where Valena had once invested her youthful dreams and romantic ideals…
-                    </a><br> <br>
-
-                                        <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After reuniting with Prapor, Eastern Engineering successfully reached a cooperation agreement with the tech giant Marianna. Valena and the first batch of Eastern Engineering trainees returned to Earth aboard Marianna's spaceship. She looked forward to reuniting with Prapor on Nox soon, embarking together on a journey to find the "Legacy" and travel to the unknown lands of Nox. However, 1 minute and 45 seconds after takeoff, Valena's spaceship exploded in mid-air. 
-
-                    </a><br> <br>
-                        <a class="Lore_txt" style="font-size: 130%;"><b>Interviews transcript</b></a><br> <br>
-                        <a class="Lore_txt"><b>Interviewee: Claudia</b></a><br>
-                        <a class="Lore_txt">"Comrade Valena is the kind of sniper that our predecessors would have admired, while I… still have much to learn."
-                        </a><br> <br>
-                                                <a class="Lore_txt"><b>Interviewee: Karin</b></a><br>
-                        <a class="Lore_txt">"When Lida saw her favorite older brother chatting warmly with Comrade Valena, she must have felt a storm of emotions. She thought she had completely left her rival behind, only to meet her again on the distant Nox Planet. The intense clash between the younger and older women must have sparked a heated ♡…"
-                        </a><br> <br>
-                                                <a class="Lore_txt"><b>Interviewee: Elena</b></a><br>
-                        <a class="Lore_txt">"Stop, stop, stop! The leader has just assumed her position. Speculating about her relationships like this is highly inappropriate!"
-                        </a><br> <br>
-
-
-                    
-                </td>
-            </tr>
-
-
-
-        </table>
+        <div style="text-align: left; width: 43%; border: none">
             <br>
 
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">Valena</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 2.5vw;"></a></td>
+                    </tr>
+                </table>
 
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.5vw;">[ BASIC INFORMATION ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-        <table class="menu" style="margin-top: 0px; margin: 0px; width: 97%;">
-            <tr class="menu_tr_1 text" style="text-align: left;">
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">CODENAME</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 1.2vw;">Guide</a></td>
+                    </tr>
+                </table>
                 
-                <td class="menu_td menu_td_1" style=" border: 0px; padding: 5px;" >
-                    <a class="Lore_txt" style="font-size: 130%;"><b>Notes</b></a><br> <br>
-                    <a class="Lore_txt" style="text-align: left;">In an older version of Valena Personal History, it was said that her grandfather fought in a war against David(israel) </a>                </td>
-            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">RACE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Earthling</a></td>
+                    </tr>
+                </table>
 
-        </table>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">OCCUPATION</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">	Military Personal</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">EGO STRENGTH</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">None</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">NATIONALITY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Primorsky republic</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">CLASS</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">NPC</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">AFFILIATION</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">	Eastern Project Preparatory Group</a></td>
+                    </tr>
+                </table>
+
+            </div>
+
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.5vw;">[ PERSONAL HISTORY ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;"> Valena Edmoundovna was one of the earliest members of the Eastern Project preparatory group sent to Nox Planet. On one hand, resources and manpower were extremely scarce; on the other, she was unfamiliar with the Unified Territory. These factors made her work exceptionally challenging. However, she remained undaunted, for her, the search for the "Legacy" held extraordinary significance.</a>
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;"> Valena was born in 1976 in Petrograd (now called Ingemarlandia). Her father was a nuclear submarine officer, her mother a secondary school teacher, and her grandfather had fought in the Great Patriotic War(WW2). She excelled academically from a young age, graduating from the experimental high school affiliated with Proletarsk University and then enrolling in the Дальневосточное высшее общевойсковое командное училище (Far Eastern Higher Combined Arms Command School) named after Marshal K. K. Rokossovsky.</a>
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;">In 1995, Valena graduated, received her commission, and was assigned to the 120th Guards Naval Infantry Brigade, not far from her hometown. However, the Union soon fell into disarray and civil war. After crossing nearly the entire nation with her comrades, she managed to find refuge in the Primoriye using the connections she had built during her time at the military academy. Fortunately, this area was spared from the flames of war but had become part of the newly formed "Primorsky Republic."</a>
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;">Despite surviving such turmoil, Valena did not settle in the Primoriye for long. The semi-autonomous megacorporation Nefteyugansk Trust, wealthy beyond measure, launched the "Eastern Project" to search for the "Legacy" on Nox Planet and sought assistance from the Primorsky Republic. Nox Planet, as it happened, was a place where Valena had once invested her youthful dreams and romantic ideals…</a>
+                        </td>
+                    </tr>
+                </table>
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;">After reuniting with Prapor, Eastern Engineering successfully reached a cooperation agreement with the tech giant Marianna. Valena and the first batch of Eastern Engineering trainees returned to Earth aboard Marianna's spaceship. She looked forward to reuniting with Prapor on Nox soon, embarking together on a journey to find the "Legacy" and travel to the unknown lands of Nox. However, 1 minute and 45 seconds after takeoff, Valena's spaceship exploded in mid-air.</a>
+                        </td>
+                    </tr>
+                </table>
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;"></a>
+                        </td>
+                    </tr>
+                </table>
+                <table class="menu" style="border: 0px; margin-left: 3vw;">
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0; margin-left: 3vw; ">
+                            <a class="Name" style="font-size: 1.2vw;"></a>
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+        </div>
+
         <br>
-        </div>
+        <br>
+        <br>
+        <br>
+        <br>
 
-        <div class="menu_element" style="margin: 0px;">
-        <table class="menu" style="width: 97%; margin: 0px; border-bottom: 0px;">
-            <tr class="menu_tr_1 text">
-                <td class="menu_td_2" ><input type="button" class="button_CH" value="Base"  id="1" ></button></td>
-            </tr>
 
-        </table>
-
-        <table class="menu" style="margin-top: 0px; margin: 0px; width: 97%; height: 40vw;">
-            <tr class="menu_tr_1 text">
-                <td class="menu_td menu_td_1" style=" border: 0px; text-align: center; " ><img src="IMG.png" style="height: 40vw;" id="3"> </td>
-            </tr>
-
-        </table>
-        </div>
-        
-	</body>
+    </body>
 </html>
