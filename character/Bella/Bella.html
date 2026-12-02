@@ -1,639 +1,447 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<meta charset="utf-8" />
-		<title>KEDR wiki</title>
-		<link rel="stylesheet" type="text/css" href="..\..\wiki.css"/>
-		<script type="text/javascript" src="../Character.js" defer></script>
-		<meta http-equiv="X-UA-compatible" content="IE=edge" >
-        <link rel="icon" href="..\..\Codename_Cedar_Cover_Image.webp">
-	</head>
-		<body style="background-color:rgb(29, 29, 29);">
-        <table class="menu" style="font-size: 150%;">
-        <tr class="menu_tr_1">
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="padding-left: 0.2vw;">Related topics :</a></td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;" href="../../character_list.html">[Characters]</a></td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;" href="../../Faction/EntenteOrg/EntenteOrg.html">[Entente]</a><td>
-            <td class="td_stat_info" style="width: 25%;"><a class="Name" style="text-decoration: none;"href="../../Faction/EntenteOrg/SubGroup/Multi_national_force_ruvila.html">[Multi-National Force Mission Ruvila]</a><td></td>
-        </tr>
-        </table>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+    </head>
+    <body>
 
-        
-        <table class="menu">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style="width:50%; border: 0px; padding: 0px; text-align: left;">
+        <img src="../../main screen ui/border.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
 
-                    <table class="menu" style="border: 0px; ">
-                        <tr class="menu_tr_1" style="font-size: 250%;">
-                            <td class="td_stat_info" style="width: 25%;"><a class="Name">Bella</a></td>
-                            <td class="td_stat_info" style="width: 25%;"><a class="Name">★★★★★</a></td>
-                        </tr>
-                    </table>
-                    
-                    <table class="menu" style="border: 3px solid rgb(82, 82, 82); background-color: rgb(41, 41, 41);">
-                        <tr class="menu_tr_1" style="font-weight:bold;">
-                            <td class="td_stat_info">[ BASIC FILE ]</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Codename</td>
-                            <td class="td_stat_info">teacup (ТИКАП)</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Race</td>
-                            <td class="td_stat_info">Earthling</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Occupation</td>
-                            <td class="td_stat_info">Military Personnel</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">EGO Strength</td>
-                            <td class="td_stat_info">None</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Nationality</td>
-                            <td class="td_stat_info">United Vespuccian States</td>
-                        </tr>
-                       <tr class="menu_tr_1">
-                            <td class="td_stat_info">Class</td>
-                            <td class="td_stat_info">Commander</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Command lineup</td>
-                            <td class="td_stat_info">vehicle | Sniper | Heavy Weapon Specialist | Supporter | Any </td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Affiliation</td>
-                            <td class="td_stat_info">Multi-National Force Mission Ruvila</td>
-                        </tr>
-                      </table>
+        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 17%; left: 47%; width: 30vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 4;">
 
-                    <table class="menu" style="border: 3px solid rgb(82, 82, 82); background-color: rgb(41, 41, 41);">
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../index.html">[ MAIN MENU ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Bella_Story.html">[ CHARACTER STORY ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Bella_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
 
-                        <tr class="menu_tr_1" style="font-weight:bold;">
-                            <td class="td_stat_info" colspan="2">[ BASIC ATTRIBUTES ]</td>
-                        </tr>
-                                                <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Health</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
 
-                            <td class="td_stat_info">&nbsp; Defense</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Movement Speed</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
 
-                            <td class="td_stat_info">&nbsp; Armor Value</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Moral Value</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 20px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
 
-                            <td class="td_stat_info">&nbsp;  Mobile Shooting</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Hit Projection</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
+                <div style="font-weight: bold; margin-bottom: 20px;">
+                    [ CHARACTER INFO ]
+                </div>
 
-                        </tr>
-                    </table>
-
-                                                             <table class="menu" style="border: 3px solid rgb(82, 82, 82); background-color: rgb(41, 41, 41);">
-
-                        <tr class="menu_tr_1" style="font-weight:bold;">
-                            <td class="td_stat_info" colspan="2">[ GUN ATTRIBUTES ]</td>
-                        </tr>
-
-                        <tr class="menu_tr_1 td_stat_info">
-                            <td class="td_stat_info" colspan="2">
-                            <div style="height: 7vw; background-image: url('GUN.png'); width: 100%;" class="IMG_CH">
-                            </td>
-                        </tr>
-
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Weapon Type</td>
-                            <td class="td_stat_info"><a>Assault Rifle</a><a class="menu_sub" href="https://en.wikipedia.org/wiki/CAR-15#GUU-5/P">&nbsp;[GUU-5p]</a></td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Damage</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-
-                            <td class="td_stat_info">&nbsp;  Ammo Capacity	</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Attack Range</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-
-                            
-
-                            <td class="td_stat_info">&nbsp; Proficiency </td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing]% &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Morale Damage</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-
-                            <td class="td_stat_info">&nbsp; Armor Penetration </td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Critical Hit Rate</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing]% &nbsp;</td>
-
-                            <td class="td_stat_info">&nbsp; Reload Time </td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing]s &nbsp;</td>
-                        </tr> 
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">&nbsp; Fire Rate</td>
-                            <td class="td_stat_info" style="font-weight: bold; text-align: right;">[missing] &nbsp;</td>
-                        </tr> 
- 
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info" colspan="2">&nbsp; Damage Reduction</td>
-                            <td class="td_stat_info" colspan="2" style="font-weight: bold; text-align: right;">[missing]</td>
-                        </tr>
-                        
-                    </table>
-                    <br>
-                </td>
+                <div style="font-weight: bold; margin-bottom: 5px;">
+                    [ APPEARANCE ]
+                </div>
                 
-                <td class="menu_td menu_td_1 IMG_text"
-                    style="width:50%; border:0px; vertical-align:top;">
+                <a class="hover_text" onclick="changeSkin('base')">
+                    Base Skin <span id="baseCheck">[x]</span>
+                </a>
 
-                    <table class="menu" style="border:0px; font-size:100%;">
-                        <tr>
-                            <td class="td_stat_info" style="font-weight:bold; text-align:center;">
-                                <a class="menu_sub" id="1" href="#">
-                                    [BASE]
-                                </a>
-                            </td>
+                <br>
 
-                            <td class="td_stat_info" style="font-weight:bold; text-align:center;">
-                                <a class="menu_sub" id="2" href="#">
-                                    [AFFECTION SKIN]
-                                </a>
-                            </td>
-                        </tr>
-                    </table>
+                <a class="hover_text" onclick="changeSkin('affection')">
+                    Affection Skin <span id="affectionCheck">[ ]</span>
+                </a>
 
-                    <a id="imageLink" href="IMG.png" target="_blank"
-                    style="display:block; text-decoration:none; justify-content: center; display: grid ;" >
-                        <img id="3" src="IMG.png" style="display:block; width:auto; max-width: 47vw; max-height: 46vw; height: auto;">
-                    </a>
+                <script>
+                function changeSkin(skin) {
 
-                    <script>
-                        const img = document.getElementById("3");
-                        const link = document.getElementById("imageLink");
+                    const image = document.getElementById("characterSkin");
 
-                        setInterval(function () {
-                            link.href = img.src;
-                        }, 100);
-                    </script>
+                    const baseCheck = document.getElementById("baseCheck");
+                    const affectionCheck = document.getElementById("affectionCheck");
 
-                </td>
-            </tr>
+                    if (skin === "base") {
+                        image.src = "IMG.png";
 
+                        baseCheck.textContent = "[x]";
+                        affectionCheck.textContent = "[ ]";
+                    }
 
+                    else if (skin === "affection") {
+                        image.src = "IMG2.png";
 
-        </table>
-<div class="menu_element" >
-        <table class="menu" style="width: 97;  border-bottom: 0px;  margin: 0px;">
-            <tr class="menu_tr_1 text">
-                <td class="menu_td_2" ><input type="button" class="button_CH" value="Active skill"  id="10" ></button></td>
-                <td class="menu_td_2" ><input type="button" class="button_CH" value="Passive 1"  id="11" ></button></td>
-                <td class="menu_td_2" ><input type="button" class="button_CH" value="Passive 2"  id="12" ></button></td>
-            </tr>
-        </table>
+                        baseCheck.textContent = "[ ]";
+                        affectionCheck.textContent = "[x]";
+                    }
+                }
+                </script>
 
-               <table class="menu" style="margin-top: 0px; margin: 0px;">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style="width:10%; border-width: 0px;" ><div style="height: 6vw; background-image: url('SKILL.png'); width: 100%;" class="IMG_CH"></td>
-                <td class="menu_td menu_td_1" style="width:90%; border-width: 0px;">
-                    <table class="menu" style="border: 0px;  margin: 0px;" id="20">
-                        <tbody style="width: max-content;">
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info" style="width:20%">Name</td>
-                            <td class="td_stat_info" style="width:80%">Place_holder</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Active Time</td>
-                            <td class="td_stat_info">20s</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 1</td>
-                            <td class="td_stat_info">Place_holder</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 2</td>
-                            <td class="td_stat_info">Place_holder</td>
-                        </tr>
-                        </tbody>
-                    </table>
-                    <table class="menu" style="border: 0px; display: none; " id="21">
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info" style="width:20%">Name</td>
-                            <td class="td_stat_info" style="width:80%">Place_holder</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Active Time</td>
-                            <td class="td_stat_info">passive</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 1</td>
-                            <td class="td_stat_info">Place_holder</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 2</td>
-                            <td class="td_stat_info">Place_holder</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Place_holder</td>
-                            <td class="td_stat_info">Place_holder</td>
-                        </tr>
-                    </table>
-                    <table class="menu" style="border: 0px; display: none;" id="22">
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info" style="width:20%">Name</td>
-                            <td class="td_stat_info" style="width:80%">other passive</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">Active Time</td>
-                            <td class="td_stat_info">passive</td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 1</td>
-                            <td class="td_stat_info"></td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info">LVL 2</td>
-                            <td class="td_stat_info"></td>
-                        </tr>
-                        <tr class="menu_tr_1">
-                            <td class="td_stat_info"></td>
-                            <td class="td_stat_info"> </td>
-                        </tr>
-                    </table>
-
-</div>
-                </td>
-            </tr>
-
-
-
-        </table>
+            </div>
+        </div>
 
         <br>
-
-        <table class="menu" style="margin: 0px;">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style=" border: 0px; text-align: left; padding: 5px; margin: 0px; justify-content: center; display:grid" ><div class="text" style="text-align: left; font-size: 100%; padding: 5px; max-width:900px ; padding-left: 2%; justify-content: center;">
-                    <a class="Lore_txt" style="font-size: 130%;"><b>Personal History</b></a><br> <br>
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The mission failed to secure incriminating evidence against Prapor within the Republic. Consequently, higher command concluded that reinforcement required not merely material and manpower, but also intellectual support. Though Jacqueline sought to defeat Prapor single-handedly and both General McDonald and the Army were highly reluctant, viewing it as an attempt to claim credit, the Air Force generously dispatched their strategic advisor, Bella, a young woman already regarded as the most brilliant military theorist in the Vespuccian Air Force.
-
-                    </a><br> <br>
-
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bella's theory is the so-called "SBO", Strike-Based Operations. She takes particular delight in promoting her theory to anyone she encounters. As she typically speaks rather slowly yet covers extensive ground, Bella favours employing baffling acronyms such as NG (New Generation), JA (Joint Attack), EDO (Expedited Decision Operations) and SKC3 (Superiority based on Knowledge, Command and Control). This earned her the nickname "AG", the Acronym Generator. Bella's theory borrows heavily from concepts and structures within postmodern philosophy, leaving listeners perpetually on the verge of understanding.
-                    </a><br> <br>
-
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;During her childhood, Bella witnessed first-hand several protracted and devastating localised wars launched by the Entente organisation. The precocious Bella, after careful reflection, concluded that the problem lay in the Union's outdated and conservative military doctrine. They were fixated on decisive battles, occupation and annihilating the enemy. When objectives proved unattainable, they resorted to simplistic solutions like bolstering troop numbers and firepower, or even rashly demanding the use of nuclear weapons. Warfare, she argued, ought to be conducted in a more controllable, intelligent manner, with minimal collateral damage.
-                    </a><br> <br>  
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Thus Bella employed numerous postmodern philosophical concepts to reshape military doctrine dominated by classical mechanics. Her ideas garnered immediate and widespread acclaim upon introduction. Moreover, under the guise of these theories, the Entente did indeed achieve decisive victories in several localised conflicts.
-                    </a><br> <br>  
-                    <a class="Lore_txt" >
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;However, these victories stemmed less from the potency of the new theory than from sheer military might and technological superiority. While the enemy's will to fight was indeed shattered, it remains unclear whether this resulted from SBO doctrine or the sheer intimidation of the Union's unrivalled dominance following its dissolution. In essence, Bella's new theory functioned as the Emperor's New Clothes within the multinational force: no one truly understood it, yet all feared being exposed as fools and thus pretended comprehension.
-
-                     </a><br> <br>
-    
-                </td>
-            </tr>
-        </table>
-
+        <br>
+        <br>
+        <br>
+        <br>
         <br>
 
-        <table class="menu" style="margin-top: 0px; margin: 0px;">
-            <tr class="menu_tr_1">
-                <td class="menu_td menu_td_1" style="width:90%; border-width: 0px;">
-                    <table class="menu" style="border: 0px;  margin: 0px;" id="20">
-                        <tbody style="width: max-content;">
-                            <tr class="menu_tr_1" style="font-weight:bold;">
-                                <td class="td_stat_info" style="width:15%">&nbsp; [ VOICE LINES ]</td>
-                                <td class="td_stat_info" style="width:70%"></td>
-                            </tr>
-                            <tr class="menu_tr_1">
-                                <td style="font-weight: bold; width:15%; text-align: center; color: rgb(196, 196, 0);">Scene</td>
-                                <td style="font-weight: bold; width:70%; text-align: center; color: rgb(196, 196, 0);">Dialogue</td>
-                            </tr>
+        <div style="text-align: left; width: 43%; border: none">
+            <br>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold;  padding-top: 10px; padding-bottom: 10px;">Obtain Dialogue (Self-Introduction)</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">Bella Epstein</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 2.5vw;">★★★★★</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Enter Main Interface</td>
-                                <td class="td_stat_info">
-                                  
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.5vw;">[ BASIC INFORMATION ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 1</td>
-                                <td class="td_stat_info">
-                                 
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">CODENAME</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style=" font-size: 1.2vw;">Teacup (ТИКАП)</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 2</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">BIRTHDAY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">December 24th</a></td>
+                    </tr>
+                </table>
+                
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">RACE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Earthling</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 3</td>
-                                <td class="td_stat_info">
-                                
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">OCCUPATION</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Military Personnel</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 4</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">EGO STRENGTH</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">None</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Extended Idle Period</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">NATIONALITY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">United Vespuccian State</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 5 (Affinity Requirement)</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">CLASS</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Commander</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 6 (Affinity Requirement)</td>
-                                <td class="td_stat_info">
-                               
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">AFFILIATION</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Multi-National Force Mission Ruvila</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 7 (Affinity Requirement)</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">RU Voice</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">[ MISSING ]</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 8 (Affinity Requirement)</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">JP Voice</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;">Masami Fujikawa</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Main Interface Greeting 9 (Affinity Requirement)</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+            </div>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">High-Frequency Interactions</td>
-                                <td class="td_stat_info">
-                                 
-                                </td>
-                            </tr>
+            <br><br>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Training</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[ BASIC STATS ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Level Up</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[] HEALTH</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">630</a></td>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Join Squad</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
-                            
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Stage Victory</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] ARMOR VALUE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">1170</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Stage Defeat</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[] DEFENSE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">280</a></td>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Enter Stage</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] MORAL VALUE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">1200</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Battle Commence</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[] MOBILITY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">2.7</a></td>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Voluntary Retreat</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] MOBILE FIRING</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">Yes</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Select</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+            </div>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Move</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+            <br><br>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Attack</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[ WEAPON STATS ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Skill</td>
-                                <td class="td_stat_info">
-                                  
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1 td_stat_info">
+                        <td class="td_stat_info" colspan="2">
+                            <div style="height: 7vw; background-image: url('GUN.png'); width: 100%;" class="IMG_CH">
+                        </td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Board Vehicle</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">WEAPON TYPE </a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">GUU-5p Assault Rifle</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Exit Vehicle</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">DMG</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">88</a></td>
+                        
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] RANGE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">3 Tiles</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Gain Buff</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">AMMO</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">30 Round</a></td>
+                        
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] PROFICIENCY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">35%</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Enemy Kill</td>
-                                <td class="td_stat_info">
-                                  
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">MORALE DMG</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">12</a></td>
+                        
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] ARMOR PEN</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">12</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Enemy Routed</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">CRIT RATE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">8%</a></td>
+                        
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;">[] RELOAD</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">3.2s</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Armour Decreased After Attack</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">FIRE RATE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">9</a></td>
+                        
+                        <td class="td_stat_info" style="padding-top: 0; "><a class="Name" style="font-size: 1.2vw;"></a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Armour Depleted</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">DMG RANGE REDUCTION</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;">0.85/0.74/0.68</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Knocked Down</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+            </div>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Suppressed State</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+            <br><br>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Routed Retreat State</td>
-                                <td class="td_stat_info">
-                                    
-                                </td>
-                            </tr>
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[ ACTIVE SKILL ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Login Greeting</td>
-                                <td class="td_stat_info">
-                                    KEDR
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1 td_stat_info">
+                        <td class="td_stat_info" colspan="2">
+                            <div style="height: 7vw; background-image: url('SKILL.png'); width: 35%;" class="IMG_CH">
+                        </td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Daytime Greeting</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">COGNITIVE UPGRADE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Evening Greeting</td>
-                                <td class="td_stat_info">
-                                  
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 1</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">Designate a target square, increasing the movement speed of all friendly combatants by 25% when moving towards the target square, and increasing damage dealt to enemy combatants within the target square by 14% (lasts 6 seconds).</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Late Night Greeting</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">COOLDOWN</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">20s</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Midnight Greeting</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Character Birthday</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 5</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">Designate a target square, increasing the movement speed of all friendly combatants by 25% when moving towards the target square, and increasing damage dealt to enemy combatants within the target square by 22.8% (lasts 6 seconds).</a></td>
+                    </tr>
+                </table>
 
-                            <tr class="menu_tr_1">
-                                <td class="td_stat_info" style="font-weight: bold; padding-top: 10px; padding-bottom: 10px;">Player Birthday</td>
-                                <td class="td_stat_info">
-                                   
-                                </td>
-                            </tr>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">COOLDOWN</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">20s</a></td>
+                    </tr>
+                </table>
 
-                        </tbody>
-                    </table>
-                </td>
-            </tr>
-        </table>
+            </div>
+
+            <br> <br>
+
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[ PASSIVE SKILL 1 ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">STRATEGIC ATTACK</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 1</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">All friendly combatants gain 7.7% increased moving-shot damage.</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 5</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">All friendly combatants gain 11.6% increased mobile shooting damage.</a></td>
+                    </tr>
+                </table>
+            </div>
+
+            <br><br>
+
+            <div>
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0; font-weight: bold;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">[ PASSIVE SKILL 2 ]</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">BOYD CYCLE</a></td>
+                        <td class="td_stat_info" style="padding-top: 0; text-align: right;"><a class="Name" style="font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 1</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">After reloading, all friendly combatants within a 2-tile radius and the user gain an 8.3% increase in single-shot damage and an 8% increase in rate of fire (lasting 3 seconds).</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;"></a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 1.2vw;">LEVEL 5</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;" colspan="3"><a class="Name" style="font-size: 1.2vw;">After reloading, all friendly combatants within a 2-tile radius and the user gain a 12.2% increase in single-shot damage and an 11.7% increase in rate of fire (lasting 3 seconds).</a></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <br>
+        <br>
+        <br>
 
 
-         
-        
-	</body>
+    </body>
 </html>
