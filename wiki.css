@@ -48,6 +48,16 @@ body
     background-color: rgb(196, 196, 0);
 }
 
+.hover_image:hover {
+    transition: transform 0.25s ease;
+    transform: scale(1.05);
+}
+
+.hover_border:hover {
+    background-color: #808000;
+}
+
+
 
 .intro
 {
