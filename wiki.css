@@ -2,6 +2,30 @@
 @font-face { font-family: futura; src: url("font/futura/futura-pt/FuturaCyrillicBook.ttf"); } 
 @font-face { font-family: AC7; src: url("font/ACES07_Regular.ttf"); } 
 
+
+
+/*test for index.html */
+.title_index
+{
+
+    font-size: 1.7vw;
+
+    color: rgb(196, 196, 0);
+    display: flex;
+    letter-spacing:1px;
+
+    justify-content: left;
+    align-items: center;
+    margin: 0px;
+    margin-bottom: 0.5vw;
+    margin-top: 0.5vw;
+    text-align: left;
+    font-family: AC7;
+    letter-spacing: 0.09vh;
+}
+
+
+
 fieldset
 {
     border: rgb(255, 255, 255) solid ;
