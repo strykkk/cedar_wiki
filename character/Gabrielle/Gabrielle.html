@@ -20,7 +20,13 @@
             <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
             <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
 
-        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 15%; left: 47%; width: 35vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 4;">
+        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 15%; left: 47%; width: 35vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: -2;">
+       
+        <div style="position: fixed; top: 15%; left: 47%; padding: 0; border: 0; border-radius: 0; z-index: 10;">
+            <a id="imageLink" href="IMG.png" target="_blank">
+                <img id="3" src="link_click.png" style="display:block; width:auto; width: 30vw; max-height: 46vw; height: auto;">
+            </a>
+        </div>
 
         <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
             <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
@@ -63,12 +69,14 @@
                 function changeSkin(skin) {
 
                     const image = document.getElementById("characterSkin");
+                    const imageLink = document.getElementById("imageLink");
 
                     const baseCheck = document.getElementById("baseCheck");
                     const affectionCheck = document.getElementById("affectionCheck");
 
                     if (skin === "base") {
                         image.src = "IMG.png";
+                        imageLink.href = "IMG.png";
 
                         baseCheck.textContent = "[x]";
                         affectionCheck.textContent = "[ ]";
@@ -76,10 +84,12 @@
 
                     else if (skin === "affection") {
                         image.src = "IMG2.png";
+                        imageLink.href = "IMG2.png";
 
                         baseCheck.textContent = "[ ]";
                         affectionCheck.textContent = "[x]";
                     }
+                    
                 }
                 </script>
 
