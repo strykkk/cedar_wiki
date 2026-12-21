@@ -333,23 +333,9 @@ tr {
     text-decoration:none;
 }
 
-.card-blank{
-    width:220px;
-    border-radius:8px;
-    border: 2px solid rgb(82, 82, 82, 0%);
-    overflow:hidden;
-    position:relative;
-    text-decoration:none;
-}
-
-.card-image{
-    height:175px;
-    position:relative;
-
-}
 
 .vehicle-content{
-    padding:10px;
+    padding-top:10px;
 }
 
 .vehicle-info{
@@ -357,16 +343,22 @@ tr {
     justify-content:space-between;
     align-items:center;
     font-size:14px;
-    margin-bottom:15px;
+    margin-bottom:5px;
     color:  rgb(196, 196, 0);
 }
 
 .vehicle-name{
-    font-size:22px;
-    font-weight:bold;
+    font-size:20px;
     margin-bottom:0px;
     text-align: Center;
     color:  rgb(196, 196, 0);
+}
+
+.vehicle-flag-background{
+    background-position:top; 
+    background-size: 18.3vw; 
+    background-repeat: no-repeat;
+    background-color: #292929;
 }
 
 .card-section{
