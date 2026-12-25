@@ -24,7 +24,7 @@
        
         <div style="position: fixed; top: 15%; left: 47%; padding: 0; border: 0; border-radius: 0; z-index: 10;">
             <a id="imageLink" href="IMG.png" target="_blank">
-                <img id="3" src="link_click.png" style="display:block; width:auto; width: 30vw; max-height: 46vw; height: auto;">
+                <img id="3" src="../link_click.png" style="display:block; width:auto; width: 30vw; max-height: 46vw; height: auto;">
             </a>
         </div>
 
@@ -36,7 +36,7 @@
             </div>
 
             <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
-                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 35px); white-space: nowrap;">=================================================================================================</a>
             </div>
         </div>
 
@@ -46,7 +46,7 @@
             <br>
             <br>
             <div style="font-size: 1.5vw; color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
-
+                <br>
                 <div style="font-weight: bold; margin-bottom: 20px;">
                     [ CHARACTER INFO ]
                 </div>
@@ -64,6 +64,14 @@
                 <a class="hover_text" onclick="changeSkin('affection')">
                     Affection Skin <span id="affectionCheck">[ ]</span>
                 </a>
+                <br>
+                <a class="hover_text" onclick="changeSkin('JP_Base')">
+                    JP Base Skin <span id="JP_baseCheck">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="changeSkin('JP_Affection')">
+                    JP Affection Skin <span id="JP_affectionCheck">[ ]</span>
+                </a>
 
                 <script>
                 function changeSkin(skin) {
@@ -73,6 +81,8 @@
 
                     const baseCheck = document.getElementById("baseCheck");
                     const affectionCheck = document.getElementById("affectionCheck");
+                    const JP_baseCheck = document.getElementById("JP_baseCheck");
+                    const JP_affectionCheck = document.getElementById("JP_affectionCheck");
 
                     if (skin === "base") {
                         image.src = "IMG.png";
@@ -80,6 +90,8 @@
 
                         baseCheck.textContent = "[x]";
                         affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[ ]";
                     }
 
                     else if (skin === "affection") {
@@ -88,6 +100,28 @@
 
                         baseCheck.textContent = "[ ]";
                         affectionCheck.textContent = "[x]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[ ]";
+                    }
+
+                    else if (skin === "JP_Base") {
+                        image.src = "JP1.png";
+                        imageLink.href = "JP1.png";
+
+                        baseCheck.textContent = "[ ]";
+                        affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[x]";
+                        JP_affectionCheck.textContent = "[ ]";
+                    }
+
+                    else if (skin === "JP_Affection") {
+                        image.src = "JP2.png";
+                        imageLink.href = "JP2.png";
+
+                        baseCheck.textContent = "[ ]";
+                        affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[x]";
                     }
                     
                 }
@@ -107,6 +141,8 @@
             <br>
 
             <div>
+                <br>
+                <br>
                 <table class="menu" style="border: 0px;" >
                     <tr class="menu_tr_1" >
                         <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">Gabrielle Liu</a></td>
