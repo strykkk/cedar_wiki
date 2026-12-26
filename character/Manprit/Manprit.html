@@ -15,11 +15,17 @@
     </head>
     <body>
 
-        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
-            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
-            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+       <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+        <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+        <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
 
-        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 15%; left: 47%; width: 32vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 4;">
+        <img id="characterSkin" src="IMG.png" style="position: fixed; top: 15%; left: 47%; width: 35vw; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: -2;">
+       
+        <div style="position: fixed; top: 15%; left: 47%; padding: 0; border: 0; border-radius: 0; z-index: 10;">
+            <a id="imageLink" href="IMG.png" target="_blank">
+                <img id="3" src="../link_click.png" style="display:block; width:auto; width: 30vw; max-height: 46vw; height: auto;">
+            </a>
+        </div>
 
         <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
             <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
@@ -57,28 +63,66 @@
                 <a class="hover_text" onclick="changeSkin('affection')">
                     Affection Skin <span id="affectionCheck">[ ]</span>
                 </a>
+                <br>
+                <a class="hover_text" onclick="changeSkin('JP_Base')">
+                    JP Base Skin <span id="JP_baseCheck">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="changeSkin('JP_Affection')">
+                    JP Affection Skin <span id="JP_affectionCheck">[ ]</span>
+                </a>
 
                 <script>
                 function changeSkin(skin) {
 
                     const image = document.getElementById("characterSkin");
+                    const imageLink = document.getElementById("imageLink");
 
                     const baseCheck = document.getElementById("baseCheck");
                     const affectionCheck = document.getElementById("affectionCheck");
+                    const JP_baseCheck = document.getElementById("JP_baseCheck");
+                    const JP_affectionCheck = document.getElementById("JP_affectionCheck");
 
                     if (skin === "base") {
                         image.src = "IMG.png";
+                        imageLink.href = "IMG.png";
 
                         baseCheck.textContent = "[x]";
                         affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[ ]";
                     }
 
                     else if (skin === "affection") {
                         image.src = "IMG2.png";
+                        imageLink.href = "IMG2.png";
 
                         baseCheck.textContent = "[ ]";
                         affectionCheck.textContent = "[x]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[ ]";
                     }
+
+                    else if (skin === "JP_Base") {
+                        image.src = "JP1.png";
+                        imageLink.href = "JP1.png";
+
+                        baseCheck.textContent = "[ ]";
+                        affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[x]";
+                        JP_affectionCheck.textContent = "[ ]";
+                    }
+
+                    else if (skin === "JP_Affection") {
+                        image.src = "JP2.png";
+                        imageLink.href = "JP2.png";
+
+                        baseCheck.textContent = "[ ]";
+                        affectionCheck.textContent = "[ ]";
+                        JP_baseCheck.textContent = "[ ]";
+                        JP_affectionCheck.textContent = "[x]";
+                    }
+                    
                 }
                 </script>
 
@@ -93,6 +137,7 @@
         <br>
 
         <div style="text-align: left; width: 43%; border: none">
+            <br>
             <br>
 
             <div>
