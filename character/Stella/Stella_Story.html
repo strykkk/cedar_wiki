@@ -26,7 +26,7 @@
 
         <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
             <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
-                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../index.html">[ MAIN MENU ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
                 <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Stella.html">[ CHARACTER INFO ]</a>
                 <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Stella_Voice.html">[ CHARACTER VOICE ]</a>
             </div>
@@ -41,27 +41,94 @@
 
             <br>
             <br>
-            <div style="font-size: clamp(11px, 1.5vw, 20px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+                       <div style="font-size:1.5vw; color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
 
-                <div style="font-weight: bold ;margin-bottom: 20px;">
+                <div style="margin-bottom: 20px;">
                     [ CHARACTER STORY ]
                 </div>
 
-                <a style="margin-bottom: 5px;">
-                    Personal History [ ]
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
                 </a>
                 <br>
-                <a style="margin-bottom: 5px;">
-                    Personal Report [ ]
+                <a class="hover_text" onclick="moveTo_Text('Repport')">
+                    Personal Report <span id="Report_Check">[ ]</span>
                 </a>
                 <br>
-                <a style="margin-bottom: 5px;">
-                    Interview Transcript [ ]
+                <a class="hover_text" onclick="moveTo_Text('Interview')">
+                    Interview Transcript <span id="Interview_Check">[ ]</span>
                 </a>
                 <br>
-                <a style="margin-bottom: 5px;">
-                    Additional Notes [ ]
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
                 </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+
+                    const History_Check = document.getElementById("History_Check");
+                    const Report_Check = document.getElementById("Report_Check");
+                    const Interview_Check = document.getElementById("Interview_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Repport") {
+
+                        var Titlle_position = document.getElementById("Report_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[x]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Interview") {
+
+                         var Titlle_position = document.getElementById("Interview_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
 
             </div>
         </div>
@@ -73,13 +140,15 @@
         <br>
         <br>
 
-        <div style="text-align: center; width: 80%; border: none">
+        <div style="text-align: center; width: 80%; border: none ; max-width:900px;" >
+            <br>
+            <br>
             <br>
 
             <div>
                 <table class="menu" style="border: 0px;" >
                     <tr class="menu_tr_1" >
-                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">STELLA PERSONAL HISTORY</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph" >STELLA PERSONAL HISTORY</a></td>
                     </tr>
                 </table>
 
@@ -125,11 +194,14 @@
                     </tr>
                 </table>
             </div>
+            <br>
+            <br>
+            <br>
 
             <div>
                 <table class="menu" style="border: 0px;" >
                     <tr class="menu_tr_1" >
-                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">STELLA PERSONAL REPORT</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Report_paragraph">STELLA PERSONAL REPORT</a></td>
                     </tr>
                 </table>
 
@@ -165,7 +237,7 @@
             <div>
                 <table class="menu" style="border: 0px;" >
                     <tr class="menu_tr_1" >
-                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">INTERVEWS TRANSCRIPT</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Interview_paragraph">INTERVEWS TRANSCRIPT</a></td>
                     </tr>
                 </table>
 
@@ -217,7 +289,7 @@
             <div>
                 <table class="menu" style="border: 0px;" >
                     <tr class="menu_tr_1" >
-                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;">NOTES</a></td>
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
                     </tr>
                 </table>
 
