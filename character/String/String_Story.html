@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+
+        <meta property="og:title" content="KEDR wiki : String">
+        <meta property="og:description" content="String's Character Page, 
+*talking about JP Uncensorship *
+-ok i'm gonna make you cosplay has string then (Bread)
+[String's character image]
+-DAYM, Gimme cash for silicone tiddies and bet, I have the body build like that anyway (Ghost_Vana)    
+    ">
+        <meta property="og:image" content="https://strykkk.github.io/cedar_wiki/character/String/icon.png">
+
+    </head>
+    <body>
+
+        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+
+
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="String.html">[ CHARACTER INFO ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="String_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
+
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
+
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 35px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="font-weight: bold ;margin-bottom: 20px;">
+                    [ CHARACTER STORY ]
+                </div>
+
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
+                </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+                    const History_Check = document.getElementById("History_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div style="text-align: center; width: 80%; border: none; max-width: 900px;">
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph">STRING PERSONAL HISTORY</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">The long-lived Circassian people are deeply attached to tradition, and their artistic skills are passed down through the ages. "String" was the title of a musician, a name handed down from generation to generation. It was said that the ancient Circassian melodies played by this master possessed a soul-stirring power: they could bring such joy that listeners forgot their sorrows and even the taste of food, or evoke such profound grief that hearts were shattered and tears flowed freely. Yet, this enchanting music has since become the stuff of legend; the warlord Mazdak, claiming to restore the orthodox teachings of the Tarab faith, banned all musical activities. While singing, hand drums, and elusive wandering bards proved difficult to eradicate completely, "high" music suffered a devastating blow and vanished long ago.</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">The name "String" had not been heard in years, at least not since the conclusion of the Secret War of Zarab and the subsequent rise of Mazdak’s power. People assumed that, given how few royal houses had escaped his clutches, and considering Mazdak’s intense loathing for music, a mere musician would have had little hope of slipping through the warlord's fingers. They were right; String had indeed failed to escape his grasp, she was currently living within Mazdak’s own court.</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Despite being the bearer of such precious Circassian artistic traditions, String remained a frail, delicate young woman, not merely in her slender fingers and slight physique, but in her spirit as well. As an artist, she was exquisitely sensitive; she was prone to melancholy over the changing seasons and bouts of self-pity. At the slightest hint of harshness from others, she would whimper and beg for mercy; conversely, a mere gesture of kindness would leave her overflowing with gratitude, and sometimes even prone to wishful romantic delusions. Yet, perhaps it was precisely this hypersensitivity that gave her music its deeply moving, unforgettable power.</a></td>
+                    </tr>
+                </table>
+                
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">The Secret War had left String destitute and displaced; having devoted her entire being to music, she knew no other way to earn a living. Unwilling to endure hunger and poverty, she had no choice but to seek the patronage of the only powerful figure who might still have a use for high art: Mazdak himself. Out of desperation, she sought out Mazdak to offer a musical performance, an ancient Circassian melody of such profound emotional resonance that it instantly dispelled whatever cruel or wicked thoughts had been brewing in his mind. </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">The warlord himself cared little for the music, yet he allowed his harem to listen as a form of diversion, hoping to alleviate the melancholy of the "golden canaries" confined within those high walls; thus, the musician became a confidante to whom the concubines could pour out their woes. </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Surprisingly, however, this musician, who appeared so vulnerable and easily bullied, served as a crucial intelligence source for the anti-Mazdak resistance. She was a close friend and "informant" to the bard Alansi. Mazdak’s every move was observed by his concubines, shared in casual conversation with the musician, and subsequently passed on by Alansi to the militia.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Alansi had long realized that the musician’s character defied simple labels like "fragile" or "sensitive." She would often speak of having no will to live while heartily devouring fruit and *pilaf*; she would lament her inner turmoil in one breath, yet instantly detect the slightest error in Alansi's playing or singing in the next. She had frequently witnessed Mazdak’s acts of brutality during his rages, yet she recounted them to Alansi with remarkable composure and precision, suggesting she had remained equally calm while witnessing the horrors firsthand. Even Alansi, who prided herself on her worldly experience, could not quite fathom the nature of this "String": was she truly frail and prone to snapping, or was she like tempered steel, supple enough to bend around a finger, yet unbreakable?
+                        </a></td>
+                    </tr>
+                </table>
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">*talking about JP Uncensorship * <br> -ok i'm gonna make you cosplay has string then (Bread) <br> [String's JP character image] <br> -DAYM, Gimme cash for silicone tiddies and bet, I have the body build like that anyway (Ghost_Vana)   </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+
+
+            
+
+            </div>
+
+        <br>
+        <br>
+        <br>
+
+
+    </body>
+</html>
