@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+
+        <meta property="og:title" content="KEDR wiki : Alansi">
+        <meta property="og:description" content="Alansi's Character Page, Zarab's Drunkest Bard ">
+        <meta property="og:image" content="https://strykkk.github.io/cedar_wiki/character/Alansi/icon.png">
+
+      
+    </head>
+    <body>
+
+        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+
+
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Alansi.html">[ CHARACTER INFO ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Alansi_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
+
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
+
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 35px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="font-weight: bold ;margin-bottom: 20px;">
+                    [ CHARACTER STORY ]
+                </div>
+
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
+                </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+                    const History_Check = document.getElementById("History_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div style="text-align: center; width: 80%; border: none; max-width: 900px;">
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph">ALANSI PERSONAL HISTORY</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">If Circassian string music embodies the culture's refined artistry, then its folk songs represent the art of living itself. Circassian folk songs are characterized by free-flowing structures and varied rhythms; they are spontaneous creations that can spring up at any moment, whether sung by farmers or shepherd boys alike. Yet, the finest pieces usually originate from professional or semi-professional bards, and Alansi stands out as a master among them. Free-spirited as the wind, she is knowledgeable, witty, and loves a lively crowd; the only things that can make her pause are a good song and fine wine.                        
+                        </a></td>
+                    </tr>
+                </table>
+                
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Alansi is a professional bard, meaning she possesses neither land nor livestock to sustain herself, relying entirely on her singing to earn her keep at gatherings. A bard’s true mettle lies in the ability to improvise lyrics and melodies on the spot. Alansi can instantly weave her observations into verse, strumming her *dombra* to accompany her own voice. Though she lacks formal training in complex music theory, whenever the mood strikes, she effortlessly produces a catchy new song that delights the audience.                        
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">From the vigils held before a baby’s birth to the coming-of-age ceremonies for young women, these events provide the perfect stage for Alansi to shine. Her songs mirror her personality: they are deeply moving and sensible, yet full of surprising, clever twists. After heating up the atmosphere with a performance that blends praise with humor, winning both applause and hospitality, she often heads home happily tipsy, swaying atop her donkey as she makes her way to the next feast.                        
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Bards are a flamboyant lot who love to vie with one another; when they gather, they engage in "song battles" much like modern rappers. If a bard hears a peer singing, failing to respond in kind is tantamount to admitting defeat. Being challenged by name to a musical duel and failing to answer is an even greater disgrace. It was precisely through such contests that Alansi forged her reputation as a top-tier bard. Her responses were always apt and humorous, laced with just the right amount of playful mockery, entertaining the audience while leaving her interlocutors speechless. Since the song battles often involved riddles and questions, Alansi’s victories demonstrated not only her knowledge of ancient fables but also her keen awareness of current events.                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">This talent shone brightest when she performed her duties in public. According to Circassian wedding customs, the groom and his groomsmen would sing the "Gal" song to coax the bride from her quarters, while the bride and her bridesmaids would sing back from within the felt tent, feigning reluctance. With Alansi lending her support, the bride would hold out for a day or two, inevitably prolonging the festivities. Astute grooms would often ply the prolific singer with rich, potent wine to "quench her thirst"; once she was tipsy, tongue-tied, and slumped in a heap on the cushions, the rest of the wedding proceedings would unfold smoothly.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">This outspoken bard, who loved to be at the center of any lively gathering, seemed born to bring joy and liven up the atmosphere. While she frequently flouted Mazdak’s bizarre prohibitions, she hardly appeared to be a threat to the warlord. Consequently, the warlord’s commanders and soldiers turned a blind eye to her antics, after all, they too wanted a spirited celebration for the New Year.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Yet, this bard served as the "data bus" connecting the scattered militia groups that were resisting Mazdak for various reasons; every man, woman, and child who enjoyed her music or engaged in song battles with her became a source of intelligence, which she then relayed to the militias across the region. Alansi’s role remained undetected largely because she rarely took to the battlefield herself. In truth, she would have made an unreliable comrade-in-arms; a few sips of fine wine would compel her to burst into song, and while her voice could stir the fighting spirit of her allies, it was just as likely to provoke the enemy's wrath.
+                        </a></td>
+                    </tr>
+                </table>
+
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">-   </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+
+
+            
+
+            </div>
+
+        <br>
+        <br>
+        <br>
+
+
+    </body>
+</html>
