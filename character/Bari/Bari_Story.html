@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+
+        <meta property="og:title" content="KEDR wiki : Bari">
+        <meta property="og:description" content="Bari's Character Page, Vanaletta's Obsessive Maid">
+        <meta property="og:image" content="https://strykkk.github.io/cedar_wiki/character/Bari/icon.png">
+
+      
+    </head>
+    <body>
+
+        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+
+
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Bari.html">[ CHARACTER INFO ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Bari_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
+
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
+
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 35px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="font-weight: bold ;margin-bottom: 20px;">
+                    [ CHARACTER STORY ]
+                </div>
+
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
+                </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+                    const History_Check = document.getElementById("History_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div style="text-align: center; width: 80%; border: none; max-width: 900px;">
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph">BARI PERSONAL HISTORY</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Despite being destitute and homeless, Princess Vanaletta is accompanied by a small, delicate, and pretty maid, so much so that, judging solely by their attire, an observer might struggle to distinguish the attendant from the princess. While the princess’s robes are certainly magnificent, they bear patches and bullet holes; conversely, the maid’s dress is exquisitely refined, adorned with numerous accessories and perfectly put together.
+                        </a></td>
+                    </tr>
+                </table>
+                
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Vanaletta is a whirlwind of energy, fond of singing, dancing, laughing, and making a ruckus, whereas Bari is the picture of poise, composure, and methodical order. Vanaletta has a vast array of interests, while Bari focuses on a single passion: her mistress. Although Vanaletta treats Bari with great care, her warmth extends to everyone around her; Bari’s loyalty, however, is reserved solely for Vanaletta, and the bond holding this mistress-maid duo together is rooted in Bari’s near-obsessive, twisted devotion.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">In a wealthy noble household, Bari’s talents could be put to even greater use; she is dexterous and endlessly patient, capable of keeping a grand estate in perfect order. As it stands, her diligence is focused entirely on Vanaletta, making her more than equal to the task. Bari possesses the ability to manipulate water, she can effortlessly control the flow of liquids for cleaning or to provide her mistress with a gentle, meticulous massage, though she can just as easily use the skill to cool down the barrel of a heavy machine gun.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Vanaletta is her treasure, a charge she must protect at all times; consequently, she inserts herself into every aspect of the princess's life, taking full control of her food, clothing, shelter, and travel. Anyone who approaches Vanaletta with ulterior motives is instantly branded an enemy, a tendency that, fortunately, spares the overly friendly princess from having to deal with many ill-intentioned guests. However, Bari is very much an indoor maid with poor physical stamina, so there are plenty of times when the roles are reversed and Vanaletta ends up looking after her.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Vanaletta is a natural socialite who loves crashing weddings to sing, dance, and cadge free meals and ice cream, habits that Bari is powerless to stop. Seeing Vanaletta having fun with others would ignite a blazing fire of jealousy in Barry’s heart; yet, whenever Mazdak’s thuggish soldiers arrived and forced them to flee in a panic, Vanaletta would unhesitatingly scoop up the mobility-impaired Bari and dash away. Nestled in Her mistress’s arms, Bari’s pupils would transform into alluring heart shapes.
+                        </a></td>
+                    </tr>
+                </table>
+
+               
+
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">-   </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+
+
+            
+
+            </div>
+
+        <br>
+        <br>
+        <br>
+
+
+    </body>
+</html>
