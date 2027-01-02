@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+
+        <meta property="og:title" content="KEDR wiki : Natasia">
+        <meta property="og:description" content="Natasia's Character Page, 
+        -Hag, 
+        -yes (hagaruma)
+        -No not you her.">
+        <meta property="og:image" content="https://strykkk.github.io/cedar_wiki/character/Natasia/icon.png">
+
+      
+    </head>
+    <body>
+
+        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+
+
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Natasia.html">[ CHARACTER INFO ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Natasia_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
+
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
+
+            <br>
+            <br>
+            <div style="font-size: clamp(11px, 1.5vw, 35px); color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="font-weight: bold ;margin-bottom: 20px;">
+                    [ CHARACTER STORY ]
+                </div>
+
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
+                </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+                    const History_Check = document.getElementById("History_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div style="text-align: center; width: 80%; border: none; max-width: 900px;">
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph">NATASIA PERSONAL HISTORY</a></td>
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Although her exact age is unknown, Natasia is generally considered the oldest warrior among the militia. She certainly acts the part, fond of loudly lecturing others, even Princess Vanalletta. By her own account, while she may not be of the direct Hatuk royal lineage, she is an elder to the princess and was among the very first warriors to pledge their protection to her.
+                        </a></td>
+                    </tr>
+                </table>
+                
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Having long lived in the most barren and isolated depths of the Hatuk Valley, the petite Natasia can nimbly scale mountains and traverse ravines like a mountain goat, weaving through rocky crevices and vanishing from sight. People say that even the restless Princess Vanalletta eventually tires herself out, yet no one has ever seen Natasia out of breath. No matter how impassable a place might seem, Natasia might suddenly emerge from it, appearing out of nowhere to lecture slackers from behind or fire a lethal shot at an unsuspecting enemy.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Natasia's lectures are not only old-fashioned but also incredibly loud; whenever the youngsters are scolded for "standing or sitting improperly," "deviating from ancient EGO training methods," "eating too much ice cream," or "spending money recklessly," their heads are left ringing from the volume. However, everyone knows she speaks this way because she is hard of hearing. Consequently, the younger generation usually tolerates the elder with an awkward, good-natured smile.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Her hearing impairment causes Natasia plenty of inconvenience. For instance, during a march, if a sudden ambush breaks out and gunfire erupts, most people scatter to take cover by the roadside; Natasia, however, simply keeps walking, oblivious to the sound of the shots. Her poor hearing also makes using communication devices difficult; when she holds an earpiece to her ear, she struggles to make out what the other person is saying, or even to tell if they are speaking at all. Perhaps for this very reason, Natasia views any modern invention brought by "outsiders" with suspicion; bolt-action firearms and optical scopes seem to be the absolute limit of what she is willing to accept.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Of course, her hearing impairment isn't entirely without its perks: occasionally, the younger generation retorts sharply to her lectures. Though Natasia flushes crimson, even the tips of her ears burning hot, she can still stammer out a cover-up: "W-what? ...I'm old, you know; I can't hear a thing!"
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Natasia once lived in long-term seclusion within a cave dwelling in the valley, a site said to have once been a magnificent summer villa for the Hatuk royal family, though most of its rooms have since collapsed. Her immediate family had long since been lost or passed away, and her interactions with the villagers had dwindled as blood ties grew distant. Like many elderly Hatuk people, Natasia had contracted Giardiasis disease, which severely compromised her E.G.O. abilities, a source of great indignity for an elder who held tradition so dear. For decades, she rarely initiated contact with the villagers; her severe hearing loss made listening to others an exhausting, taxing ordeal.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">During Vanalletta's childhood, spent constantly on the run to evade capture, Natasia's secluded home served as one of her primary hideouts. Perhaps the princess’s vitality rubbed off on the reclusive old woman; to the villagers' surprise, Natasia began appearing in public again. Shedding her former reticent persona, she became known for her loud, incessant chatter and outspoken opinions. When Vanalletta raised the banner of rebellion against Mazdak, Natasia naturally counted herself among the very first to pledge her loyalty to the cause.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Sometimes, it seems as though she does so to lend weight to her own lectures. Natasia would tell the young ones about "witnessing the Ruvilian Knights pouring through the pass en masse", yet according to the knights themselves, their ancestors had invaded the Zarab and Ruvilian plains from the distant East a full thousand years ago... It was hard to believe Natasia could truly be of such an age. However, her accounts of the Ruvilian Knights were just as disjointed and fragmentary as the other legends and proverbs she constantly recited; it was difficult to imagine them as firsthand experiences. Perhaps Natasia had simply heard these stories from her own elders.
+                        </a></td>
+                    </tr>
+                </table>
+
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">-   </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+
+
+            
+
+            </div>
+
+        <br>
+        <br>
+        <br>
+
+
+    </body>
+</html>
