@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html style="background-color:rgb(29, 29, 29);">
+    <head>
+        <meta charset="utf-8" />
+        <title>KEDR wiki</title>
+        <link rel="stylesheet" type="text/css" href="../../wiki.css"/>
+        <script type="text/javascript" src="../../wiki.js" defer></script>
+        <meta http-equiv="X-UA-compatible" content="IE=edge" >
+        <link rel="icon" href="../../Codename_Cedar_Cover_Image.webp">
+
+        
+        <meta property="og:title" content="KEDR wiki : Julius (NVA)">
+        <meta property="og:description" content="Julius's Character Page,
+Eins, zwei, drei, die beste Partei und
+Vier, fünf, sechs, der beste Konnex mit
+Sieben, acht, der Warszawa-Pakt und
+Neun, dein besten Freund
+A-B-C, die beste Armee und
+D-E-F, ein richtiger Treffer
+G-H und I, für Demokratie und
+J das ist FDJ">
+        <meta property="og:image" content="https://strykkk.github.io/cedar_wiki/character/Julius_ODR/icon.png">
+       
+
+    </head>
+    <body>
+
+        <img src="../../main screen ui/Boredr_Top.png" style="position: fixed; top: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Mid.png" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+            <img src="../../main screen ui/Border_Bot.png" style="position: fixed; bottom: 0; left: 0; width: 100%;  padding: 0; border: 0; border-radius: 0; pointer-events: none; z-index: 5;">
+
+
+        <div style="padding: 4vw; width: 100%; box-sizing: border-box; padding-bottom: 0%; position: fixed; background-color:rgb(29, 29, 29); top: 0; left: 0;">
+            <div style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 2vw;">
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="../../character_list.html">[ CHARACTER LIST ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Julius_ODR.html">[ CHARACTER INFO ]</a>
+                <a class="title_1 hover_text" style=" text-decoration: none; font-size: clamp(12px, 2.4vw, 35px); white-space: nowrap;" href="Julius_ODR_Voice.html">[ CHARACTER VOICE ]</a>
+            </div>
+
+            <div style="display: flex; justify-content: center; align-items: center; width: 100%; overflow: hidden;">
+                <a class="menu_sub" style="font-size: clamp(11px, 2.5vw, 24px); white-space: nowrap;">=================================================================================================</a>
+            </div>
+        </div>
+
+        <!-- SKIN -->
+        <div style="position: fixed; top: 12vh; right: 2vw; z-index: 10;">
+
+            <br>
+            <br>
+                      <div style="font-size:1.5vw; color: #c4c400; text-align: right; padding: 10px 25px; border-radius: 4px;">
+
+                <div style="margin-bottom: 20px;">
+                    [ CHARACTER STORY ]
+                </div>
+
+                <a class="hover_text" onclick="moveTo_Text('History')">
+                    Personal History <span id="History_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Repport')">
+                    Personal Report <span id="Report_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Interview')">
+                    Interview Transcript <span id="Interview_Check">[ ]</span>
+                </a>
+                <br>
+                <a class="hover_text" onclick="moveTo_Text('Notes')">
+                    Additional Notes <span id="Notes_Check">[ ]</span>
+                </a>
+
+                <script>
+                function moveTo_Text(Paragraph) {
+
+                    const History_Check = document.getElementById("History_Check");
+                    const Report_Check = document.getElementById("Report_Check");
+                    const Interview_Check = document.getElementById("Interview_Check");
+                    const Notes_Check = document.getElementById("Notes_Check");
+
+                    if (Paragraph === "History") {
+                        var Titlle_position = document.getElementById("History_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[x]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Repport") {
+
+                        var Titlle_position = document.getElementById("Report_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[x]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Interview") {
+
+                         var Titlle_position = document.getElementById("Interview_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[x]";
+                        Notes_Check.textContent = "[ ]";
+                    }
+
+                    else if (Paragraph === "Notes") {
+
+                         var Titlle_position = document.getElementById("Notes_paragraph").getBoundingClientRect().top;
+                        var offsetPosition = Titlle_position + window.pageYOffset - 175;
+                         window.scrollTo({
+                            top: offsetPosition
+                        });
+
+                        History_Check.textContent = "[ ]";
+                        Report_Check.textContent = "[ ]";
+                        Interview_Check.textContent = "[ ]";
+                        Notes_Check.textContent = "[x]";
+                    }
+                    
+                }
+                </script>
+
+            </div>
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+
+        <div style="text-align: center; width: 80%; border: none ; max-width:900px;" >
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="History_paragraph">JULIUS (NVA) PERSONAL HISTORY</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius is the commander of the 501th long range reconnaissance team and the captain of the Long-Range Reconnaissance Company within the 4th Motorized Infantry Division’s reconnaissance battalion.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius is the quintessential example of an outstanding officer from Ostheim: conscientious, professional, and disciplined, yet never blindly obedient to superiors. Her comrades long ago grew accustomed to deliberately ignoring the prominent animal ears atop her head, treating her as an ordinary fellow soldier while tacitly acknowledging her innate, primal instincts, instincts that granted her exceptional situational awareness and wilderness survival skills (skills that had absolutely nothing to do with any "pure" Nox bloodline).
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">For generations, Julius’s family served as game wardens in the Royal Forests of the Sobilin Province, overseeing aristocratic hunting grounds, guiding large-scale hunts, and managing timber harvesting. After her uncles perished in the Ruvilian Revolution, the Union provided the utmost care for the martyrs' families; she accompanied her grandparents to Earth, settling in the forested regions south of Ostheim. There, her grandparents, still strong and healty, could patrol and hunt across mountains, forests, and swamps just as they had back home, breathing fresh air indistinguishable from that of the planet Nox. They were spared Earth’s harsher environmental hazards, such as the acid rain that proved so toxic to the Nox people, while benefiting from modern medical care.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Raised by her grandparents, Julius developed the ability to traverse complex terrain from a young age, moving through swamps and jungles with ease. She excels at gathering intelligence using only basic equipment and her own powers of observation, without relying on vehicles or advanced reconnaissance gear. As an officer, her greatest shortcoming is perhaps her tendency to operate as a lone wolf; she prefers solving problems herself rather than delegating tasks. It is not uncommon for soldiers under her command to find themselves unable to locate their leader. Furthermore, she shows no interest in and never participates in the casual, non-duty-related chatter of her subordinates. In the old days of Ostheim, military doctrine focused entirely on highly structured mechanized corps operations, an environment where Julius's individual talents might have found little use. However, following her appointment, the National People's Army began to adopt lessons learned from multinational forces in various localized conflicts, placing greater emphasis on agile, small-scale reconnaissance teams. The long-range reconnaissance company Julius commanded had a total strength of just six officers and twenty-seven enlisted personnel. In the event of war, the company was designed to split into eight four-person teams to infiltrate deep behind enemy lines.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius knew the mission parameters for her reconnaissance teams by heart and was fully confident in her ability to execute them successfully. Yet, just before hostilities commenced, Division Headquarters issued a mysterious "important mission" directive: she was to infiltrate enemy territory and rendezvous with an SfV scout to carry out a special assignment known only to that scout. Julius accepted the order with her customary composure, though, in a rare instance of internal dissent, she silently questioned whether this special mission was truly significant enough to justify abandoning her comrades and leaving the division without its vital "eyes and ears."
+                        </a></td>
+                    </tr>
+                </table>
+
+                
+                
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Report_paragraph">JULIUS (NVA) PERSONAL REPORT</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius was a typical example of an outstanding officer in Osterheim: conscientious, responsible, professional, and disciplined yet never blindly following orders. Her comrades had long been accustomed to deliberately ignoring the conspicuous animal ears on her head, treating her as an ordinary comrade, and assuming that she possessed a certain primal insight and wilderness skills, unrelated to her pure Nox bloodline.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Raised by her grandparents, the Royal Forest Hunters of Sobilin Province, Julius developed the ability to traverse various complex terrains from a young age. She excels at gathering information using only simple equipment and her own observation skills, without relying on vehicles or advanced reconnaissance equipment.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">As an officer, Julius's biggest flaw was probably her solitary work style. She preferred to solve problems on her own rather than assign tasks. It was common for soldiers under her command to be unable to find their commander. And Julius never showed any interest in her subordinates' idle chatter unrelated to their duties, never participating in it.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius's military career had been preparing her for a possible war in Europe. She was intimately familiar with the mission she was assigned and was fully confident that she would fulfill it. However, just before the war began, her division headquarters suddenly and mysteriously conveyed an "important mission," requiring her to go behind enemy lines and meet up with an SFV reconnaissance officer to carry out a top-secret special mission.
+                        </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">Julius calmly accepted the order as usual, but she secretly harbored a rare grumbling in her heart, hoping that this special mission was really important enough to be worthwhile for her to leave behind her comrades in the reconnaissance company and her role as the eyes and ears of the entire division.
+                        </a></td>
+                    </tr>
+                </table>
+                
+               
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Interview_paragraph">INTERVEWS TRANSCRIPT</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.7vw;">SYLVIA</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw ;margin-top: 0;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">"Captain Julius's assessment: A pure-blooded Noxian, calm and resolute in character, with good relationships with his comrades, ruthless towards the people's enemies, unmarried, with clear social connections, and a recipient of an organizational medal."</a></td>
+                    </tr>
+                </table>
+
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.7vw;">NATASHA</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw ;margin-top: 0;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">"Others say Captain Julius of Steel is a robot, and the beast ears on his head are actually antennas for receiving signals. I don't believe such nonsense, I've had food poisoning with her a few times, and we've even shared a toilet session together."</a></td>
+                    </tr>
+                </table>
+
+
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.7vw;">MARIANA</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw ;margin-top: 0;">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">"After joining the team, Sylvia was running her first cross-country race behind Julius when a snake bit Julius's buttocks. However, she ran the entire race with the snake hanging on her. It wasn't until they reached their destination and took the snake off that Sylvia realized it wasn't Julius's tail."</a></td>
+                    </tr>
+                </table>
+
+            </div>
+
+            <br>
+            <br>
+            <br>
+
+            <div>
+                <table class="menu" style="border: 0px;" >
+                    <tr class="menu_tr_1" >
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="margin-left: 3vw; font-size: 2.5vw;" id="Notes_paragraph">NOTES</a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+                <table class="menu" style="border: 0px; margin-left: 4vw">
+                    <tr class="menu_tr_1">
+                        <td class="td_stat_info" style="padding-top: 0;"><a class="Name" style="font-size: 1.5vw;">- </a></td>
+                    </tr>
+                </table>
+
+
+
+
+            
+
+            </div>
+
+        <br>
+        <br>
+        <br>
+
+
+    </body>
+</html>
